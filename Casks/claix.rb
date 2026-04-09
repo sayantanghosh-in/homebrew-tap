@@ -5,22 +5,22 @@ cask "claix" do
   on_macos do
     on_intel do
       url "https://github.com/sayantanghosh-in/claix/releases/download/v#{version}/claix_#{version}_darwin_amd64.tar.gz"
-      sha256 "e7a95676ce0b417714c9a2aa101d66cbc59a0d8481b363535d447427064da080"
+      sha256 "3ccc999a623589b21e91d78dd9e30493a6c209302d0b077455559dba66638a97"
     end
     on_arm do
       url "https://github.com/sayantanghosh-in/claix/releases/download/v#{version}/claix_#{version}_darwin_arm64.tar.gz"
-      sha256 "d72736fef86c80455913fc1f2a1aef7deec90f68fad7f8f14df400cf43735328"
+      sha256 "f08ecca42ddcd06d5ede89b8b1c8754ecbe9daea46c7cf8ff7e08722d91a521c"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/sayantanghosh-in/claix/releases/download/v#{version}/claix_#{version}_linux_amd64.tar.gz"
-      sha256 "0918986710878fe9943d19cc6afcfa29c2fb52d0a5c2bd181c542f77ce9f187c"
+      sha256 "0baebc5bc64fa60ed9708992020dd8926196a13c28acaca2d22eca308b4e924f"
     end
     on_arm do
       url "https://github.com/sayantanghosh-in/claix/releases/download/v#{version}/claix_#{version}_linux_arm64.tar.gz"
-      sha256 "8d2889a80cde936868795d9eaae0ccecf994d35f21d4a8e94985e95fd2dfcb43"
+      sha256 "bf21d234344e70feb798cba90a50a346f895bce88e401db6956edb2bde4197ac"
     end
   end
 
